@@ -1,0 +1,6 @@
+# Welcome to the nieru wiki!
+
+### General
+##### [> F.A.Q & Information](https://github.com/nourio/nieru/wiki/F.A.Q-&-Information)
+##### [> Commands & Functions](https://github.com/nourio/nieru/wiki/Commands-&-Functions)
+##### [> Extra Commands](https://github.com/nourio/nieru/wiki/Extra-Commands)
